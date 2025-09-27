@@ -1,4 +1,3 @@
-
 import java.awt.Color;
 import java.awt.Dimension;
 import java.awt.event.ActionEvent;
@@ -18,6 +17,7 @@ public class TextFields extends JTextField implements ActionListener {
     JTextField addressLowField;
     JTextField loraInfoField;
     JTextField sendDataField;
+
     public static byte initialVersionNumber;
     public static byte initialAddressHigh;
     public static int initialAddressLow;
@@ -94,6 +94,7 @@ public class TextFields extends JTextField implements ActionListener {
         loraInfoField.setEditable(true);
         System.out.println("Product Model : " + initialVersionNumber);
         loraInfoField.setText("Product Model : " + initialVersionNumber);
+        loraInfoField.setBackground(Color.GREEN);
         loraInfoField.setEditable(false);
     }
 
